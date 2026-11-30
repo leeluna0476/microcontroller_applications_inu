@@ -10,6 +10,7 @@ void setup(void) {
   pinMode(BUZZ, OUTPUT);
   Serial.begin(9600);
   delay(200);
+  setup_timer2a_ctc(true, PRESCALER, 440);
 }
 
 // c c g g a a g f f e e d d c
