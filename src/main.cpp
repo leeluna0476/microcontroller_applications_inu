@@ -66,8 +66,6 @@ void loop(void) {
     Serial.println(event);
   }
   control_buzzer(event);
-
-  // delay(100);
 }
 
 void turn_off_buzz(void) {
